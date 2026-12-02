@@ -10,7 +10,7 @@ export const LIENS = {
     instagram: "https://www.instagram.com/karibu_uge/",
     linkedin: "https://fr.linkedin.com/company/karibu-uge",
     linktree: "https://linktr.ee/karibu_uge",
-    whatsapp: "https://wa.me/33768289412?text=Bonjour%2C%20j%27ai%20vu%20l%27association%20Karibu%20sur%20insta%2C%20qu%27est-ce%20que%20vous%20faites%20concr%C3%A8tement%20et%20comment%20l%27int%C3%A9gre-t-on%20%3F",
+    whatsapp: "https://wa.me/33749451634?text=Bonjour%2C%20j%27ai%20vu%20l%27association%20Karibu%20sur%20insta%2C%20qu%27est-ce%20que%20vous%20faites%20concr%C3%A8tement%20et%20comment%20l%27int%C3%A9gre-t-on%20%3F",
 };
 
 // Source : Répertoire national des associations / Annuaire des Entreprises (data.gouv.fr)
