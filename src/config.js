@@ -21,7 +21,7 @@ export const ASSOCIATION = {
     siren: "942 059 221",
     siege: "5 boulevard Descartes, 77420 Champs-sur-Marne",
     email: "karibu.uge@gmail.com",
-    directeurPublication: "[À COMPLÉTER : Prénom Nom], président·e de l'association",
+    directeurPublication: "Axel, président·e de l'association",
 };
 
 export const HEBERGEUR = {
